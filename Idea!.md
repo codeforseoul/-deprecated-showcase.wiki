@@ -17,6 +17,7 @@ _**질문 2**: 하나의 프로젝트가 진행되는데 아이디어 회의, �
 - Developer sometimes push commits to github repositories, but most of them keep it on local. (why? :smile)
 
 ## Problems to solve
+- How to collect and share idea and decision.
 - Lack of exposed information. Nobody know what we do (real time).
 - Non developers has their own tools and different minds, hates to use github... :smile: 
 
