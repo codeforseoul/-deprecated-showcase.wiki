@@ -10,6 +10,16 @@ _**질문 2**: 하나의 프로젝트가 진행되는데 아이디어 회의, �
 (@thechunsik: **out there** is one of the most important point of this project to me because anyone can discover and join projects of open community easily and freely!)
 
 
+## AS-IS
+- method of communication and sharing acitivies: email, posting at Facebook closed group.
+- Planner writes documentation for project description, schedule, todo etc on google docs.
+- Designer make some visual prototypes and works, upload images at Facebook group to ask feedback.
+- Developer sometimes push commits to github repositories, but most of them keep it on local. (why? :smile)
+
+## Problems to solve
+- Lack of exposed information. Nobody know what we do (real time).
+- Non developers has their own tools and different minds, hates to use github... :smile: 
+
 
 ## Like!
 - I just want to see other teams activities and share ours so that other people can also watch and participate.
