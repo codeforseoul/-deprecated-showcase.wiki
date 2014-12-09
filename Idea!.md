@@ -4,8 +4,7 @@ _**질문 1**: 이미 많은 프로젝트 관리 도구가 존재합니다. 그�
 
 
 
-#### Q 2: There might be different parties in a team, planner, visual designer, developer... who can give some idea, write some document, make visual prototype and works, write code...
-How these kinds of works can be shared and tracked in a team and **out there**?
+#### Q 2: There might be different parties in a team, planner, visual designer, developer... who can give some idea, write some document, make visual prototype and works, write code... How these kinds of works can be shared and tracked in a team and **out there**?
 _**질문 2**: 하나의 프로젝트가 진행되는데 아이디어 회의, 문서화, 프로토타이핑, 코드 작성 등 기획자, 디자이너, 개발자들의 각자의 역할이 존재합니다. 이러한 작업들이 어떻게 하면 쉽게 공유되고 관리하고 밖에 보여질 수 있을까요?_
 
 (@thechunsik: **out there** is one of the most important point of this project to me because anyone can discover and join projects of open community easily and freely!)
