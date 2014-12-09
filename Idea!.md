@@ -14,10 +14,11 @@ _**질문 2**: 하나의 프로젝트가 진행되는데 아이디어 회의, �
 - method of communication and sharing acitivies: email, posting at Facebook closed group, hackpad, slack, github, flickr....
 - Planner writes documentation for project description, schedule, todo etc on google docs.
 - Designer make some visual prototypes and works, upload images at Facebook group to ask feedback.
-- Developer sometimes push commits to github repositories, but most of them keep it on local. (why? :smile)
+- Developer sometimes push commits to github repositories, but most of them keep it on local. (why? :smile )
 
 ## Problems to solve
-- How to collect and share idea and decision.
+- How to collect and share idea and vote or decision.
+- Need to decide license of documents, visual works, codes.
 - Lack of exposed information. Nobody know what we do (real time).
 - Non developers has their own tools and different minds, hates to use github... :smile: 
 
