@@ -8,4 +8,4 @@ Help civic hacking project grow!
 
 생각을 나눠보시죠~   
 Waiting for your voice~   
-[[Idea!]]
+[[Idea]]
