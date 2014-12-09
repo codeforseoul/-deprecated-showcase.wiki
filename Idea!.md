@@ -25,11 +25,11 @@ _**질문 2**: 하나의 프로젝트가 진행되는데 아이디어 회의, �
 ## Like!
 - I just want to see other teams activities and share ours so that other people can also watch and participate.
 - We want to communicate with other people, not just team members.
-- Developers are not the first class citizen! We are all human! Please, don't push to make me use github! :smile:
 
 ## benchmark?
 - https://www.kickstarter.com
 - https://assembly.com
 - https://www.catchafire.org
 - http://nyc.changeby.us/#start
-- what else?
+- https://codeforphilly.org
+- what else? Allons-y!
