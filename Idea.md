@@ -33,4 +33,7 @@ _**질문 2**: 하나의 프로젝트가 진행되는데 아이디어 회의, �
 - http://nyc.changeby.us/#start
 - https://codeforphilly.org
 - https://www.mysociety.org/projects/fixmystreet/fixmystreet-in-the-uk/
-- what else? Allons-y!
+
+## kickstarter-like
+- https://github.com/Goteo/Goteo
+- https://github.com/Crowdtilt/CrowdtiltOpen
