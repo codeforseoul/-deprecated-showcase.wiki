@@ -1,6 +1,6 @@
 # Problems to solves
 
-* In many projects we combine a lot of different services to manage a project. For example some project can use this combination slack, github, [Bamboo](https://www.atlassian.com/software/bamboo), [Sonarqube](http://www.sonarqube.org/), google drive, pastebin or github gist for sharing code. How to use theses service and make relation to a project in our plateform (Plugin architecture ?). 
+* In many projects we combine a lot of different services to manage a project. For example some project can use this combination slack, github, [Bamboo](https://www.atlassian.com/software/bamboo), [Sonarqube](http://www.sonarqube.org/), Google Drive, [Pastebin](http://pastebin.com/) or Github Gist for sharing code. How to use theses service and make relation to a project in our plateform (Plugin architecture ?). 
 
 * Allow project manager and members to select only the service they use and make relation to the plateform
 
