@@ -21,4 +21,4 @@ From my point of view it's to provide plateform for managing project by:
 * Bind user to services(plateform account to github account, slack, ...)
 * Allow user to construct their own dashboard project page by adding plugin
 
-For the interface i think something similar from kickstarter interface should be good(I like it :D)
+For the interface i think something similar from kickstarter interface should be good(I like it)
