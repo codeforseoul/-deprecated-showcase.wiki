@@ -42,4 +42,6 @@
 * Name
 * Email
 * Password
-* Role
+* Description (including skills?)
+* Url?
+* Profile image?
