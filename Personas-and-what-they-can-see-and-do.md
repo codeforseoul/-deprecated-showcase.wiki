@@ -22,6 +22,8 @@ _Wanna do:_
 * Comment on Updates or General Projects
 * Join a project
 * Create a project?
+* Submit own idea?
+
 
 ### For a project member
 
@@ -32,6 +34,7 @@ _Wanna see:_
 * Roadmap / Milestones / Deadlines ?
 * Idea Pole / Discussion platform
 * Notifications
+* Own activities or contributions.
 
 _Wanna do:_
 * Same thing than: **a project member**
