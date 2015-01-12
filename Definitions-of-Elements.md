@@ -1,8 +1,9 @@
 ### Organization Information
 * Name
-* Logo(Optional)
+* Logo (Optional)
 * Description
 * People participating
+* Url (Optional)
 
 ### Project Information
 * Name
@@ -30,8 +31,15 @@
 * Status
 * Deadline (Optional)
 * Estimation ?
+* Milestone (Optional)
 
 ### Idea Pole
 * Name
 * Description
 * Votes
+
+### User
+* Name
+* Email
+* Password
+* Role
